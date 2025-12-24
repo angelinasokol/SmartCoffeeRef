@@ -1,5 +1,4 @@
-// Drink.kt
-package com.bignerdranch.android.smartcaferef
+package com.bignerdranch.android.smartcoffeeref
 
 import androidx.annotation.DrawableRes
 
