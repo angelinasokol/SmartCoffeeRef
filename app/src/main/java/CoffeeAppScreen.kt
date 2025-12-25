@@ -737,7 +737,7 @@ fun InfoScreenContent() {
             Column {
                 ListItem(
                     headlineContent = { Text("Разработчик") },
-                    supportingContent = { Text("Big Nerd Ranch") },
+                    supportingContent = { Text("Соколова А.А.") },
                     leadingContent = {
                         Icon(Icons.Default.Person, contentDescription = null)
                     }
@@ -757,7 +757,7 @@ fun InfoScreenContent() {
 
                 ListItem(
                     headlineContent = { Text("Дата сборки") },
-                    supportingContent = { Text("1 января 2024") },
+                    supportingContent = { Text("20 декабря 2025") },
                     leadingContent = {
                         Icon(Icons.Default.DateRange, contentDescription = null)
                     }
