@@ -62,7 +62,7 @@ fun CoffeeAppScreen(
                     // Простой селектор города (временно без выпадающего списка)
                     Button(
                         onClick = {
-                            val cities = listOf("Москва", "Санкт-Петербург", "Сочи")
+                            val cities = listOf("Москва", "Санкт-Петербург", "Сочи", "Иркутск", "Пхукет", "Казань")
                             val nextCity = cities[(cities.indexOf(uiState.city) + 1) % cities.size]
                             viewModel.updateCity(nextCity)
                         },

@@ -1,4 +1,3 @@
-// OpenWeatherApi.kt (исправленная версия)
 package com.bignerdranch.android.smartcoffeeref
 
 import kotlinx.coroutines.Dispatchers
@@ -18,20 +17,19 @@ data class CurrentWeather(
 )
 
 object OpenWeatherApi {
-    // ЗАКОММЕНТИРУЙ РЕАЛЬНЫЙ ЗАПРОС ПОКА, ИСПОЛЬЗУЙ МОК
-    private const val USE_MOCK = true // Поставь true пока тестируешь
+    private const val USE_MOCK = true
 
     suspend fun getCurrentWeather(city: String): CurrentWeather {
-        return withContext(Dispatchers.IO) { // ВАЖНО: делаем в фоновом потоке
+        return withContext(Dispatchers.IO) {
             if (USE_MOCK) {
-                // Мок-данные для тестирования
-                delay(1000) // Имитация задержки сети
+
+                delay(1000)
                 return@withContext mockWeather(city)
             }
 
             // Реальный запрос (пока закомментирован)
             /*
-            val url = "https://api.openweathermap.org/data/2.5/weather?q=$city&appid=ТВОЙ_КЛЮЧ&units=metric&lang=ru"
+            val url = "https://api.openweathermap.org/data/2.5/weather?q=$city&appid=dacf978b1f89f4852700b6c807a764c7&units=metric&lang=ru"
             val request = Request.Builder().url(url).build()
             val response = OkHttpClient().newCall(request).execute()
 
@@ -44,16 +42,18 @@ object OpenWeatherApi {
             }
             */
 
-            // Пока возвращаем мок
             mockWeather(city)
         }
     }
 
     private fun mockWeather(city: String): CurrentWeather {
         val mockTemps = mapOf(
-            "Москва" to 12.5,
+            "Москва" to 5.5,
             "Санкт-Петербург" to 8.3,
-            "Сочи" to 25.7
+            "Сочи" to 15.7,
+            "Иркутск" to -10.9,
+            "Пхукет" to 30.7,
+            "Казань" to 6.4
         )
 
         val temp = mockTemps[city] ?: 20.0
