@@ -1,4 +1,3 @@
-// ViewModel.kt
 package com.bignerdranch.android.smartcoffeeref
 
 import androidx.compose.runtime.mutableStateOf
@@ -27,9 +26,9 @@ class CoffeeViewModel : ViewModel() {
     }
 
     private fun loadDrinks() {
-        // Используем drinks напрямую из DrinkRepository
+
         _uiState.value = _uiState.value.copy(
-            drinks = DrinkRepository.drinks, // ← ИСПРАВЛЕНО
+            drinks = DrinkRepository.drinks,
             isLoading = false
         )
     }
@@ -52,7 +51,6 @@ class CoffeeViewModel : ViewModel() {
                     isLoading = false
                 )
 
-                // Подбираем напиток
                 recommendDrinkByTemperature(weather.temperature)
 
             } catch (e: Exception) {

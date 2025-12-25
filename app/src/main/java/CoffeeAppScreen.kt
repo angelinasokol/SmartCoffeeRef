@@ -1,6 +1,5 @@
 package com.bignerdranch.android.smartcoffeeref
 
-// Основные импорты Compose
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -59,7 +58,6 @@ fun CoffeeAppScreen(
                     titleContentColor = MaterialTheme.colorScheme.onSurface
                 ),
                 actions = {
-                    // Простой селектор города (временно без выпадающего списка)
                     Button(
                         onClick = {
                             val cities = listOf("Москва", "Санкт-Петербург", "Сочи", "Иркутск", "Пхукет", "Казань")

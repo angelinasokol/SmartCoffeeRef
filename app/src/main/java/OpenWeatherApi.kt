@@ -27,7 +27,7 @@ object OpenWeatherApi {
                 return@withContext mockWeather(city)
             }
 
-            // Реальный запрос (пока закомментирован)
+
             /*
             val url = "https://api.openweathermap.org/data/2.5/weather?q=$city&appid=dacf978b1f89f4852700b6c807a764c7&units=metric&lang=ru"
             val request = Request.Builder().url(url).build()

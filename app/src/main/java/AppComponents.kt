@@ -1,4 +1,3 @@
-// AppComponents.kt (исправленная версия)
 package com.bignerdranch.android.smartcoffeeref
 
 import androidx.compose.foundation.background
@@ -21,8 +20,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
 
-// =========== ОШИБКА И ПУСТОЕ СОСТОЯНИЕ ===========
-
 @Composable
 fun ErrorState(
     message: String,
@@ -35,9 +32,8 @@ fun ErrorState(
             .fillMaxWidth()
             .padding(vertical = 40.dp)
     ) {
-        // ЗАМЕНИЛИ ErrorOutline на Warning или другую доступную иконку
         Icon(
-            Icons.Default.Warning, // ← ИСПРАВЛЕНО
+            Icons.Default.Warning,
             contentDescription = "Ошибка",
             tint = MaterialTheme.colorScheme.error,
             modifier = Modifier.size(64.dp)
@@ -81,9 +77,8 @@ fun EmptyState(onRetry: () -> Unit) {
             .fillMaxWidth()
             .padding(vertical = 60.dp)
     ) {
-        // Используем любую доступную иконку
         Icon(
-            Icons.Default.Close, // ← ИСПРАВЛЕНО (иконка кофе)
+            Icons.Default.Close,
             contentDescription = "Нет напитков",
             tint = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.size(80.dp)
@@ -113,8 +108,6 @@ fun EmptyState(onRetry: () -> Unit) {
         }
     }
 }
-
-// =========== КАРТОЧКА НАПИТКА ===========
 
 @androidx.compose.material3.ExperimentalMaterial3Api
 @Composable

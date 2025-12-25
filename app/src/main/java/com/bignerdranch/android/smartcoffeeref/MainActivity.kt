@@ -28,7 +28,6 @@ fun MainApp() {
         ) {
             CoffeeAppScreen(
                 onDrinkClick = { drinkName ->
-                    // Пока ничего не делаем — можно оставить пустым
                 }
             )
         }
