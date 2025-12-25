@@ -1,4 +1,4 @@
-// DrinkDetailDialog.kt
+
 package com.bignerdranch.android.smartcoffeeref
 
 import androidx.compose.foundation.Image
